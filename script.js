@@ -36,6 +36,13 @@ const content = {
     },
     internships: [
       {
+        logo: "./申万宏源香港.JPG",
+        company: "申万宏源（香港）",
+        department: "投行业务",
+        time: "2026.11 - 至今",
+        location: "香港",
+      },
+      {
         logo: "./广发证券.jpg",
         company: "广发证券",
         department: "投行业务",
@@ -51,8 +58,8 @@ const content = {
       },
       {
         logo: "./投控东海.JPG",
-        company: "深圳市投控东海投资有限公司",
-        department: "并购业务部",
+        company: "投控东海",
+        department: "私募股权投资",
         time: "2026.03 - 2026.05",
         location: "深圳",
       },
@@ -132,6 +139,13 @@ const content = {
     },
     internships: [
       {
+        logo: "./申万宏源香港.JPG",
+        company: "Shenwan Hongyuan (HK)",
+        department: "Investment Banking",
+        time: "Nov 2026 - Present",
+        location: "Hong Kong SAR",
+      },
+      {
         logo: "./广发证券.jpg",
         company: "GF Securities",
         department: "Investment Banking",
@@ -148,7 +162,7 @@ const content = {
       {
         logo: "./投控东海.JPG",
         company: "Toposcend Capital",
-        department: "M&A",
+        department: "Private Equity",
         time: "Mar 2026 - May 2026",
         location: "Shenzhen",
       },
@@ -164,11 +178,11 @@ const content = {
         company: "Harvest Global Capital Investments",
         department: "Strategic Marketing Department",
         time: "Jul 2024 - Aug 2024",
-        location: "Hong Kong",
+        location: "Hong Kong SAR",
       },
       {
         logo: "./平安银行.jpg",
-        company: "Ping An Bank Co., Ltd. Shenzhen Branch",
+        company: "Ping An Bank",
         department: "Retail Loan Department",
         time: "Jan 2024 - Feb 2024",
         location: "Shenzhen",
